@@ -2,6 +2,8 @@
 
 An Arduino-powered physical strategy game inspired by paintball combat. Players authenticate using RFID cards and then battle against a computer opponent by choosing hiding locations and attack targets. Servo motors, LEDs, buttons, and an LCD display work together to create an interactive tabletop paintball experience.
 
+[![Paintball Demo](https://img.youtube.com/vi/CUwAG6yQuLk/maxresdefault.jpg)](https://youtube.com/shorts/CUwAG6yQuLk)
+
 ## Overview
 
 Paintball is a single-player Arduino game where the player competes against a computer-controlled opponent. Both sides have three health points and must strategically choose where to hide and where to attack each round.
